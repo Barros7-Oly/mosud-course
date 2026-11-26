@@ -1,4 +1,4 @@
-﻿-- ФИО: Барруш Мариу Антониу Пинту, группа ИНБО-22-23, вариант: общая работа
+﻿-- ФИО: Баррош Мариу, группа ИНБО-22-23, вариант: общая работа
 -- Lab 01: deploy PostgreSQL and load the Olist dataset
 -- Run: psql -U postgres -h localhost -d olist -f lab01.sql
 -- Requires the 9 CSV files in C:/data/olist

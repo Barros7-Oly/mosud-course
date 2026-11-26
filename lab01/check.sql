@@ -1,4 +1,4 @@
-﻿-- ФИО:  Барруш Мариу Антониу Пинту, группа ИНБО-22-23, lab01
+﻿-- ФИО: Баррош Мариу, группа ИНБО-22-23, вариант: общая работа
 -- Lab 01: integrity checks for the Olist dataset
 
 -- 1. Row counts per table
